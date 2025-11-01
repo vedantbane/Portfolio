@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Bootstrap Example</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</head>
+<style>
+    /* Icon Section Styling */
+    .skills-section {
+      padding: 50px 0;
+      background-color: #f9f9f9;
+      text-align: center;
+    }
+
+    .skills-section h2 {
+      margin-bottom: 30px;
+    }
+
+    .skill-box {
+      display: inline-block;
+      width: 180px;
+      padding: 20px;
+      margin: 10px;
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: 0.3s;
+
+    }
+
+    .skill-box:hover {
+      background-color: #e8f4ff;
+      transform: scale(1.05);
+    }
+
+    .skill-box i {
+      font-size: 40px;
+      color: #337ab7;
+      margin-bottom: 10px;
+    }
+
+    .skill-name {
+      font-size: 18px;
+      font-weight: bold;
+      color: #333;
+    }
+  </style>
+<body>
+
+<nav class="navbar navbar-inverse">
+  <div class="container-fluid">
+    <div class="navbar-header">
+      <a class="navbar-brand" href="#">WebSiteName</a>
+    </div>
+    <ul class="nav navbar-nav navbar-right">
+      <li class="active"><a href="#">Home</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+  
+
+<div class="container">
+  <div class="jumbotron" style="text-align: center;
+  background-image: url('https://tse2.mm.bing.net/th/id/OIP.hMQZfTTRCCCxFF18JMdxPQHaC1?rs=1&pid=ImgDetMain&o=7&rm=3');">
+    <h1 style="color: whitesmoke;">Hi I'm Vedant Bane!</h1>
+    <p style="color: whitesmoke;">Web Designer and Developer.</p>
+    <a href="projects.html" class="btn btn-info">View My Projects</a>
+  </div>
+
+  <div id="about" style="margin-top: 10%;">
+  <h2 style="text-align: center;"><strong>About Me</strong></h2>
+  <p style="text-align:center;font-size: 25px;">Hello my name is Vedant!</p>
+  <p style="text-align:center;">Aspiring Software Engineer with a strong academic foundation and hands-on experience in developing and testing APIs. Adept at using modern technologies to create efficient and scalable solutions. Eager to contribute skills in software development and problem-solving to a dynamic team.</p>
+</div>
+
+ <!-- Skills / Icons Section -->
+  <div class="skills-section">
+    <div class="container">
+      <h2>My Skills</h2>
+      <div class="skill-box">
+        <i class="glyphicon glyphicon-console"></i>
+        <div class="skill-name">HTML</div>
+      </div>
+      <div class="skill-box">
+        <i class="glyphicon glyphicon-pencil"></i>
+        <div class="skill-name">CSS</div>
+      </div>
+      <div class="skill-box">
+        <i class="glyphicon glyphicon-flash"></i>
+        <div class="skill-name">JavaScript</div>
+      </div>
+    </div>
+  </div>
+
+<footer>
+  <div class="container-fluid" style="text-align:center;">
+    <h3>&copy; Vedant Bane</h3>
+  </div>
+</footer>
+  
+</div>
+
+
+</body>
+</html>
